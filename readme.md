@@ -32,4 +32,41 @@ items to be stored, updated, and billed persistently using files.
 ---
 
 ## 📂 File Structure
+SuperMarket_Billing_System/
+│
+├── src/
+│ └── main.cpp # Main source code
+│
+├── .gitignore # Git ignore rules
+└── README.md # Project documentation
 
+
+## ✨ Features
+
+- Add items to supermarket inventory  
+- Store item data using file handling  
+- Generate customer bills  
+- Automatically update inventory after billing  
+- Menu-driven console interface  
+
+---
+
+## 🛠️ Technologies Used
+
+- **Language:** C++  
+- **Concepts:**  
+  - Object-Oriented Programming  
+  - File Handling (`ifstream`, `ofstream`)  
+  - String Parsing (`stringstream`)  
+- **Platform:** Windows (`windows.h`)  
+
+---
+
+## 🧾 Inventory File Format
+
+Inventory data is stored in **CSV format**:
+
+
+Files are created automatically when the program runs.
+
+---
