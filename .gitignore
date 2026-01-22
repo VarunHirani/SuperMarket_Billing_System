@@ -1,0 +1,10 @@
+# Windows binaries
+*.exe
+
+# Build artifacts
+*.o
+*.out
+build/
+
+# VS Code
+.vscode/
